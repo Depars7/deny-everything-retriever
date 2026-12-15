@@ -3,8 +3,9 @@
 Editorial cartoon, flat vector shapes only (Pillow): a golden
 retriever sits proudly in the middle of a sofa cushion that has
 exploded, white fluff everywhere, wearing the calm of a dog certain
-nothing happened. No input, no randomness, no network: running this
-twice produces byte-identical output.
+nothing happened. One teacup sits upright and unspilled on the arm:
+the denial is total. No input, no randomness, no network: running
+this twice produces byte-identical output.
 """
 
 import math
@@ -12,6 +13,7 @@ import os
 
 from PIL import Image, ImageDraw
 
+# Square canvas, exactly the gate size.
 W = H = 1024
 BG = (227, 168, 43)        # mustard wall
 FLOOR = (196, 138, 32)
